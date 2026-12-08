@@ -75,6 +75,10 @@ multipass handler runs that pull request with its PostGraphile pins moved to `5.
 is the 5.1.4 build with Constructive's scoped preset removed. Constructive's scoped introspection is its own port of the
 schema-scoped idea, which multipass replaces upstream.
 
+The [HTTP load report](constructive-http.md) measures the whole server with 480 tenant APIs on one database. With
+400 resident handlers its RSS was 618 MiB with multipass against 1,027 MiB on Constructive main,
+and a new tenant's handler built in 28–43 ms against 464–617 ms.
+
 ## Method
 
 - **Matrix.** `bench:memory`: scenario A with N = 1, 20, 60, 150 and scenario B with M = 1, 10, 50. Each point ran in

@@ -34,7 +34,8 @@ Choose a reading path:
   [exact metrics](results/local-metrics.json).
 - **PostGraphile 5.3.0:** the [5.3.0 multipass report](results/postgraphile-5.3.0-multipass/README.md)
   compares 5.2.2 with 5.3.0 and `gather.pgMultipassIntrospection: true`, on this matrix
-  and in Constructive's GraphQL server.
+  and in Constructive's GraphQL server, including under
+  [multi-tenant HTTP load](results/postgraphile-5.3.0-multipass/constructive-http.md).
 
 Apart from the 5.3.0 report, the result tree contains only the A/B comparison and its
 raw evidence.

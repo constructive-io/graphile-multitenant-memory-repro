@@ -1,0 +1,638 @@
+{
+  "A": {
+    "capacity": {
+      "runs": 3,
+      "levels": {
+        "25": {
+          "handlers": 25,
+          "rssMiB": 333.09375,
+          "peakRssMiB": 333.09375,
+          "heapUsedMiB": 132.33644104003906,
+          "cacheEstMiBPerHandler": 14.621422424316407,
+          "coldBuildP50Ms": 463.6771669999998,
+          "coldBuildP95Ms": 613.438917,
+          "steadyP50Ms": 10.619000000006054,
+          "steadyP99Ms": 33.90983300000153,
+          "steadyRequests": 835,
+          "steadyOk": 835,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 125,
+          "offeredSends": 960,
+          "distinctHosts": 25,
+          "failed": 0
+        },
+        "100": {
+          "handlers": 100,
+          "rssMiB": 502.71484375,
+          "peakRssMiB": 510.4296875,
+          "heapUsedMiB": 317.01586151123047,
+          "cacheEstMiBPerHandler": 13.104466094970704,
+          "coldBuildP50Ms": 492.825582999998,
+          "coldBuildP95Ms": 590.2657500000059,
+          "steadyP50Ms": 14.849874999999884,
+          "steadyP99Ms": 37.630374999993364,
+          "steadyRequests": 941,
+          "steadyOk": 941,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 19,
+          "offeredSends": 960,
+          "distinctHosts": 100,
+          "failed": 0
+        },
+        "200": {
+          "handlers": 200,
+          "rssMiB": 705.59375,
+          "peakRssMiB": 705.59375,
+          "heapUsedMiB": 520.9171524047852,
+          "cacheEstMiBPerHandler": 12.977135276794433,
+          "coldBuildP50Ms": 523.7703749999928,
+          "coldBuildP95Ms": 598.6765829999931,
+          "steadyP50Ms": 15.355208000022685,
+          "steadyP99Ms": 33.14791599998716,
+          "steadyRequests": 945,
+          "steadyOk": 945,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 15,
+          "offeredSends": 960,
+          "distinctHosts": 200,
+          "failed": 0
+        },
+        "300": {
+          "handlers": 300,
+          "rssMiB": 906.2890625,
+          "peakRssMiB": 906.2890625,
+          "heapUsedMiB": 713.9623336791992,
+          "cacheEstMiBPerHandler": 13.56759381612142,
+          "coldBuildP50Ms": 574.2865840000159,
+          "coldBuildP95Ms": 673.1176669999841,
+          "steadyP50Ms": 15.475500000000466,
+          "steadyP99Ms": 44.541292000038084,
+          "steadyRequests": 940,
+          "steadyOk": 940,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 20,
+          "offeredSends": 960,
+          "distinctHosts": 300,
+          "failed": 0
+        },
+        "400": {
+          "handlers": 400,
+          "rssMiB": 1026.55078125,
+          "peakRssMiB": 1120.9140625,
+          "heapUsedMiB": 898.1277008056641,
+          "cacheEstMiBPerHandler": 13.013341541290282,
+          "coldBuildP50Ms": 616.779291999992,
+          "coldBuildP95Ms": 698.2277089999989,
+          "steadyP50Ms": 15.50441699998919,
+          "steadyP99Ms": 122.96549999999115,
+          "steadyRequests": 940,
+          "steadyOk": 940,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 20,
+          "offeredSends": 960,
+          "distinctHosts": 400,
+          "failed": 0
+        },
+        "480": {
+          "handlers": 400,
+          "rssMiB": 1469.0390625,
+          "peakRssMiB": 1469.0390625,
+          "heapUsedMiB": 1228.6274795532227,
+          "cacheEstMiBPerHandler": 14.075498218536376,
+          "coldBuildP50Ms": 559.8999999999651,
+          "coldBuildP95Ms": 815.1182079999708,
+          "steadyP50Ms": 14.657957999967039,
+          "steadyP99Ms": 2870.003292999929,
+          "steadyRequests": 791,
+          "steadyOk": 791,
+          "steadyBuilds": 87,
+          "steadyRebuildP50Ms": 732.2627499999944,
+          "steady503": 0,
+          "missedSends": 169,
+          "offeredSends": 960,
+          "distinctHosts": 419,
+          "failed": 0
+        }
+      },
+      "revisitP50Ms": 5.728791999979876,
+      "revisitBuilds": 0,
+      "peakRssMiB": 1469.0390625,
+      "perRun480": [
+        {
+          "rssMiB": 1477.48046875,
+          "heapUsedMiB": 1231.535530090332,
+          "handlers": 390
+        },
+        {
+          "rssMiB": 1469.0390625,
+          "heapUsedMiB": 1228.6274795532227,
+          "handlers": 400
+        },
+        {
+          "rssMiB": 1314.265625,
+          "heapUsedMiB": 1103.006446838379,
+          "handlers": 400
+        }
+      ],
+      "peakRssRangeMiB": [
+        1314.265625,
+        1477.48046875
+      ],
+      "highestResident": null,
+      "unexpected": [
+        0,
+        0,
+        0
+      ],
+      "status503PerRun": [
+        0,
+        0,
+        0
+      ],
+      "missedSends": [
+        345,
+        356,
+        493
+      ],
+      "diagnostics": [
+        [],
+        [],
+        []
+      ],
+      "revision": [
+        "c204c8b90"
+      ],
+      "cpu": {
+        "perRun": [
+          {
+            "max": 85.21008403361344,
+            "mean": 15.482981726445566,
+            "over85": 1,
+            "samples": 583
+          },
+          {
+            "max": 60.33333333333333,
+            "mean": 15.07624495950249,
+            "over85": 0,
+            "samples": 562
+          },
+          {
+            "max": 79.04290429042904,
+            "mean": 14.27968932819094,
+            "over85": 0,
+            "samples": 560
+          }
+        ],
+        "maxOfRuns": 85.21008403361344,
+        "medianMean": 15.07624495950249,
+        "changes": [
+          ""
+        ]
+      }
+    },
+    "impact": {
+      "hotBaselineP50": 13.704540999999153,
+      "hotBaselineP99": 39.82600000000093,
+      "hotImpactP50": 8.495166999986395,
+      "hotImpactP99": 129.53241700000945,
+      "coldFirstP50": 2764.8452099999995,
+      "coldFirstP95": 3903.713252000016,
+      "coldFirstOk": 440,
+      "coldFirst": 440,
+      "cold503": 0,
+      "retries": 0,
+      "retryOk": 0,
+      "hotNotOk": 0,
+      "runs": 3,
+      "perRun": [
+        {
+          "hotBaselineP50": 13.37395800000013,
+          "hotBaselineP99": 39.82600000000093,
+          "hotImpactP50": 8.495166999986395,
+          "hotImpactP99": 132.17066600000544,
+          "coldFirstP50": 2652.4332509999804,
+          "coldFirstP95": 4173.047502000001,
+          "coldFirstOk": 440,
+          "coldFirst": 440,
+          "cold503": 0,
+          "retries": 0,
+          "retryOk": 0,
+          "hotNotOk": 0
+        },
+        {
+          "hotBaselineP50": 13.82537500000035,
+          "hotBaselineP99": 68.90675000000192,
+          "hotImpactP50": 8.53045800000109,
+          "hotImpactP99": 129.53241700000945,
+          "coldFirstP50": 2959.196960000001,
+          "coldFirstP95": 3903.713252000016,
+          "coldFirstOk": 440,
+          "coldFirst": 440,
+          "cold503": 0,
+          "retries": 0,
+          "retryOk": 0,
+          "hotNotOk": 0
+        },
+        {
+          "hotBaselineP50": 13.704540999999153,
+          "hotBaselineP99": 32.83749999999418,
+          "hotImpactP50": 7.830457999982173,
+          "hotImpactP99": 108.45975100000214,
+          "coldFirstP50": 2764.8452099999995,
+          "coldFirstP95": 3465.3830849999795,
+          "coldFirstOk": 440,
+          "coldFirst": 440,
+          "cold503": 0,
+          "retries": 0,
+          "retryOk": 0,
+          "hotNotOk": 0
+        }
+      ],
+      "summaryFractions": [
+        {
+          "firstCold503Fraction": 0,
+          "eventualColdHttpSuccessFraction": 1,
+          "retryHttpSuccessFraction": null
+        },
+        {
+          "firstCold503Fraction": 0,
+          "eventualColdHttpSuccessFraction": 1,
+          "retryHttpSuccessFraction": null
+        },
+        {
+          "firstCold503Fraction": 0,
+          "eventualColdHttpSuccessFraction": 1,
+          "retryHttpSuccessFraction": null
+        }
+      ],
+      "revision": [
+        "c204c8b90"
+      ],
+      "diagnostics": [
+        [],
+        [],
+        []
+      ],
+      "unexpected": [
+        0,
+        0,
+        0
+      ],
+      "cpu": {
+        "perRun": [
+          {
+            "max": 96.52317880794702,
+            "mean": 29.65007278959594,
+            "over85": 2,
+            "samples": 259
+          },
+          {
+            "max": 86.08247422680412,
+            "mean": 29.686854027259045,
+            "over85": 1,
+            "samples": 259
+          },
+          {
+            "max": 63.0225080385852,
+            "mean": 25.759671825768738,
+            "over85": 0,
+            "samples": 257
+          }
+        ],
+        "maxOfRuns": 96.52317880794702,
+        "medianMean": 29.65007278959594,
+        "changes": [
+          ""
+        ]
+      }
+    }
+  },
+  "B": {
+    "capacity": {
+      "runs": 3,
+      "levels": {
+        "25": {
+          "handlers": 25,
+          "rssMiB": 295.921875,
+          "peakRssMiB": 295.921875,
+          "heapUsedMiB": 134.4332046508789,
+          "cacheEstMiBPerHandler": 12.524575805664062,
+          "coldBuildP50Ms": 42.575624999999945,
+          "coldBuildP95Ms": 72.98199999999997,
+          "steadyP50Ms": 10.194416999998793,
+          "steadyP99Ms": 35.294333999998344,
+          "steadyRequests": 815,
+          "steadyOk": 815,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 145,
+          "offeredSends": 960,
+          "distinctHosts": 25,
+          "failed": 0
+        },
+        "100": {
+          "handlers": 100,
+          "rssMiB": 360.03515625,
+          "peakRssMiB": 360.03515625,
+          "heapUsedMiB": 175.12018585205078,
+          "cacheEstMiBPerHandler": 12.475798110961914,
+          "coldBuildP50Ms": 28.510375000005297,
+          "coldBuildP95Ms": 47.134665999998106,
+          "steadyP50Ms": 14.677791999987676,
+          "steadyP99Ms": 36.30745799999568,
+          "steadyRequests": 944,
+          "steadyOk": 944,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 16,
+          "offeredSends": 960,
+          "distinctHosts": 100,
+          "failed": 0
+        },
+        "200": {
+          "handlers": 200,
+          "rssMiB": 436.9296875,
+          "peakRssMiB": 451.41015625,
+          "heapUsedMiB": 233.71541595458984,
+          "cacheEstMiBPerHandler": 12.394849357604981,
+          "coldBuildP50Ms": 27.595167000006768,
+          "coldBuildP95Ms": 42.39849999999569,
+          "steadyP50Ms": 14.760375000012573,
+          "steadyP99Ms": 31.532124999997905,
+          "steadyRequests": 942,
+          "steadyOk": 942,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 18,
+          "offeredSends": 960,
+          "distinctHosts": 200,
+          "failed": 0
+        },
+        "300": {
+          "handlers": 300,
+          "rssMiB": 526.9296875,
+          "peakRssMiB": 526.9296875,
+          "heapUsedMiB": 343.1624755859375,
+          "cacheEstMiBPerHandler": 12.373667958577474,
+          "coldBuildP50Ms": 27.831208999996306,
+          "coldBuildP95Ms": 38.94949999998789,
+          "steadyP50Ms": 14.993124999979045,
+          "steadyP99Ms": 32.704375000001164,
+          "steadyRequests": 949,
+          "steadyOk": 949,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 12,
+          "offeredSends": 960,
+          "distinctHosts": 300,
+          "failed": 0
+        },
+        "400": {
+          "handlers": 400,
+          "rssMiB": 618.44921875,
+          "peakRssMiB": 618.44921875,
+          "heapUsedMiB": 415.4255676269531,
+          "cacheEstMiBPerHandler": 12.35959903717041,
+          "coldBuildP50Ms": 27.98933300000499,
+          "coldBuildP95Ms": 39.93454200000269,
+          "steadyP50Ms": 15.124290999985533,
+          "steadyP99Ms": 37.40341700002318,
+          "steadyRequests": 947,
+          "steadyOk": 947,
+          "steadyBuilds": 0,
+          "steadyRebuildP50Ms": null,
+          "steady503": 0,
+          "missedSends": 13,
+          "offeredSends": 960,
+          "distinctHosts": 400,
+          "failed": 0
+        },
+        "480": {
+          "handlers": 400,
+          "rssMiB": 1382.09375,
+          "peakRssMiB": 1382.09375,
+          "heapUsedMiB": 1143.9797592163086,
+          "cacheEstMiBPerHandler": 12.675686836242676,
+          "coldBuildP50Ms": 30.78579200000968,
+          "coldBuildP95Ms": 44.64924999998766,
+          "steadyP50Ms": 36.96812500001397,
+          "steadyP99Ms": 86.88716699997894,
+          "steadyRequests": 953,
+          "steadyOk": 953,
+          "steadyBuilds": 796,
+          "steadyRebuildP50Ms": 30.38504099997226,
+          "steady503": 0,
+          "missedSends": 7,
+          "offeredSends": 960,
+          "distinctHosts": 480,
+          "failed": 0
+        }
+      },
+      "revisitP50Ms": 36.26899999997113,
+      "revisitBuilds": 25,
+      "peakRssMiB": 1391.46875,
+      "perRun480": [
+        {
+          "rssMiB": 738.8046875,
+          "heapUsedMiB": 394.81737518310547,
+          "handlers": 400
+        },
+        {
+          "rssMiB": 1392.7734375,
+          "heapUsedMiB": 1143.9797592163086,
+          "handlers": 400
+        },
+        {
+          "rssMiB": 1382.09375,
+          "heapUsedMiB": 1155.3713836669922,
+          "handlers": 400
+        }
+      ],
+      "peakRssRangeMiB": [
+        738.8046875,
+        1408.6484375
+      ],
+      "highestResident": null,
+      "unexpected": [
+        0,
+        0,
+        0
+      ],
+      "status503PerRun": [
+        0,
+        0,
+        0
+      ],
+      "missedSends": [
+        124,
+        240,
+        226
+      ],
+      "diagnostics": [
+        [],
+        [],
+        []
+      ],
+      "revision": [
+        "4edd52643"
+      ],
+      "cpu": {
+        "perRun": [
+          {
+            "max": 64.16382252559727,
+            "mean": 10.81007782176193,
+            "over85": 0,
+            "samples": 307
+          },
+          {
+            "max": 50.91210613598673,
+            "mean": 9.087294907913359,
+            "over85": 0,
+            "samples": 310
+          },
+          {
+            "max": 28.499156829679595,
+            "mean": 8.422737061208272,
+            "over85": 0,
+            "samples": 307
+          }
+        ],
+        "maxOfRuns": 64.16382252559727,
+        "medianMean": 9.087294907913359,
+        "changes": [
+          ""
+        ]
+      }
+    },
+    "impact": {
+      "hotBaselineP50": 13.582833000000392,
+      "hotBaselineP99": 38.27258400000028,
+      "hotImpactP50": 12.502041999992798,
+      "hotImpactP99": 49.808167000010144,
+      "coldFirstP50": 160.35345899997628,
+      "coldFirstP95": 359.9181669999998,
+      "coldFirstOk": 440,
+      "coldFirst": 440,
+      "cold503": 0,
+      "retries": 0,
+      "retryOk": 0,
+      "hotNotOk": 0,
+      "runs": 3,
+      "perRun": [
+        {
+          "hotBaselineP50": 12.700415999999677,
+          "hotBaselineP99": 38.27258400000028,
+          "hotImpactP50": 12.345625000001746,
+          "hotImpactP99": 58.81829199999993,
+          "coldFirstP50": 160.35345899997628,
+          "coldFirstP95": 340.6151669999963,
+          "coldFirstOk": 440,
+          "coldFirst": 440,
+          "cold503": 0,
+          "retries": 0,
+          "retryOk": 0,
+          "hotNotOk": 0
+        },
+        {
+          "hotBaselineP50": 13.582833000000392,
+          "hotBaselineP99": 32.264916000000085,
+          "hotImpactP50": 12.502041999992798,
+          "hotImpactP99": 45.74962499999674,
+          "coldFirstP50": 159.7326250000042,
+          "coldFirstP95": 373.1264999999985,
+          "coldFirstOk": 440,
+          "coldFirst": 440,
+          "cold503": 0,
+          "retries": 0,
+          "retryOk": 0,
+          "hotNotOk": 0
+        },
+        {
+          "hotBaselineP50": 14.124541000001045,
+          "hotBaselineP99": 42.201084000000264,
+          "hotImpactP50": 12.82120799999393,
+          "hotImpactP99": 49.808167000010144,
+          "coldFirstP50": 162.31562500001746,
+          "coldFirstP95": 359.9181669999998,
+          "coldFirstOk": 440,
+          "coldFirst": 440,
+          "cold503": 0,
+          "retries": 0,
+          "retryOk": 0,
+          "hotNotOk": 0
+        }
+      ],
+      "summaryFractions": [
+        {
+          "firstCold503Fraction": 0,
+          "eventualColdHttpSuccessFraction": 1,
+          "retryHttpSuccessFraction": null
+        },
+        {
+          "firstCold503Fraction": 0,
+          "eventualColdHttpSuccessFraction": 1,
+          "retryHttpSuccessFraction": null
+        },
+        {
+          "firstCold503Fraction": 0,
+          "eventualColdHttpSuccessFraction": 1,
+          "retryHttpSuccessFraction": null
+        }
+      ],
+      "revision": [
+        "4edd52643"
+      ],
+      "diagnostics": [
+        [],
+        [],
+        []
+      ],
+      "unexpected": [
+        0,
+        0,
+        0
+      ],
+      "cpu": {
+        "perRun": [
+          {
+            "max": 45.67062818336163,
+            "mean": 8.491491509801929,
+            "over85": 0,
+            "samples": 240
+          },
+          {
+            "max": 38.15126050420168,
+            "mean": 7.5065396654509735,
+            "over85": 0,
+            "samples": 240
+          },
+          {
+            "max": 38.11188811188811,
+            "mean": 7.398309597441367,
+            "over85": 0,
+            "samples": 239
+          }
+        ],
+        "maxOfRuns": 45.67062818336163,
+        "medianMean": 7.5065396654509735,
+        "changes": [
+          ""
+        ]
+      }
+    }
+  }
+}
