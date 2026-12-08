@@ -133,11 +133,13 @@ BENCH_MULTIPASS=1 NODE_ENV=production GRAPHILE_ENV=production pnpm test:upstream
   alone with `BENCH_MULTIPASS=0` or `1` and
   `NODE_ENV=production GRAPHILE_ENV=production pnpm repro:enum-field`.
 - **Newer snapshots.** Check `npm view postgraphile dist-tags`, update the versions in
-  `upstream-snapshot/package.json` and the exact entries in
-  `upstream-snapshot/pnpm-workspace.yaml`, run `pnpm --dir upstream-snapshot install`
-  and commit the lockfile. Only those exact releases skip pnpm's minimum release
-  age check; `core.test.js` checks that the pins share one snapshot and match the
-  exemptions.
+  `upstream-snapshot/package.json` and the exact entries (`minimumReleaseAgeExclude`
+  and `overrides`) in `upstream-snapshot/pnpm-workspace.yaml`, run
+  `pnpm --dir upstream-snapshot install` and commit the lockfile. Only those exact
+  releases skip pnpm's minimum release age check; `core.test.js` checks that the pins
+  share one snapshot and match the exemptions. The overrides keep every Graphile
+  package on that snapshot: `snapshot-main` prereleases sort below `snapshot-next`
+  ones, so the snapshot's own `^` ranges can otherwise resolve to an older `next` build.
 
 ## Focused comparison
 

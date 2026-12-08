@@ -46,7 +46,9 @@ test('upstream snapshot manifest: one exact prerelease graph, narrowly exempted'
   for (const [name, value] of Object.entries(deps)) {
     if (name === 'pg') continue;
     const version = string(value);
-    const match = /^\d+\.\d+\.\d+-[a-z]+\.(?:next|main)-(\d{14})$/.exec(version);
+    const match = /^\d+\.\d+\.\d+-[a-z]+\.(?:next|main)-(\d{14})$/.exec(
+      version,
+    );
     assert(match, `${name}@${version} must be an exact upstream snapshot`);
     stamps.add(match[1]);
     exact.push(`${name}@${version}`);
