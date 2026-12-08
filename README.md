@@ -32,8 +32,12 @@ Choose a reading path:
   [42 raw measurements](results/COMPARISON.md#raw-measurements), then inspect the
   [verification receipt](results/comparison-verification.json) and
   [exact metrics](results/local-metrics.json).
+- **PostGraphile 5.3.0:** the [5.3.0 multipass report](results/postgraphile-5.3.0-multipass/README.md)
+  compares 5.2.2 with 5.3.0 and `gather.pgMultipassIntrospection: true`, on this matrix
+  and in Constructive's GraphQL server.
 
-The current result tree contains only the A/B comparison and its raw evidence.
+Apart from the 5.3.0 report, the result tree contains only the A/B comparison and its
+raw evidence.
 Earlier runs remain in
 [Git history](https://github.com/Zetazzz/graphile-multitenant-memory-repro/tree/20cd35cb7561aa679718be85c79db001038231c3/results).
 

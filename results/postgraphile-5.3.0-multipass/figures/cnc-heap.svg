@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 212" width="640" height="212" role="img" aria-label="Constructive GraphQL server: one API handler. Retained JS heap per handler; database with the platform schemas and 2,000 unrelated tables" font-family='system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'>
+<rect x="0" y="0" width="640" height="212" style="fill:#ffffff"/>
+<text x="16" y="24" font-size="15" font-weight="600" style="fill:#191919">Constructive GraphQL server: one API handler</text>
+<text x="16" y="43" font-size="12" style="fill:#666666">Retained JS heap per handler; database with the platform schemas and 2,000 unrelated tables</text>
+<line x1="236" y1="58" x2="236" y2="190" style="stroke:#c2c2c2;stroke-width:1"/>
+<text x="226" y="71.0" font-size="12" font-weight="600" text-anchor="end" style="fill:#191919">5.1.4, stock</text>
+<text x="226" y="85.0" font-size="11" font-weight="400" text-anchor="end" style="fill:#666666">whole-database introspection</text>
+<path d="M236,64 H540.0 Q544.0,64 544.0,68 V80 Q544.0,84 540.0,84 H236 Z" style="fill:#8f8f8f"><title>5.1.4, stock: 121.7 MiB</title></path>
+<text x="552.0" y="78.0" font-size="12" font-weight="600" style="fill:#191919;font-variant-numeric:tabular-nums">121.7 MiB</text>
+<text x="226" y="115.0" font-size="12" font-weight="600" text-anchor="end" style="fill:#191919">5.1.4 + Constructive scoped</text>
+<text x="226" y="129.0" font-size="11" font-weight="400" text-anchor="end" style="fill:#666666">what Constructive runs today</text>
+<path d="M236,108 H239.41495279416327 Q242.82990558832657,108 242.82990558832657,111.41495279416328 V124.58504720583672 Q242.82990558832657,128 239.41495279416327,128 H236 Z" style="fill:#8f8f8f"><title>5.1.4 + Constructive scoped: 2.7 MiB</title></path>
+<text x="250.8" y="122.0" font-size="12" font-weight="600" style="fill:#191919;font-variant-numeric:tabular-nums">2.7 MiB</text>
+<text x="226" y="159.0" font-size="12" font-weight="600" text-anchor="end" style="fill:#191919">5.3.0, multipass on</text>
+<text x="226" y="173.0" font-size="11" font-weight="400" text-anchor="end" style="fill:#666666">upstream multipass</text>
+<path d="M236,152 H237.85702608728516 Q239.71405217457033,152 239.71405217457033,153.85702608728516 V170.14297391271484 Q239.71405217457033,172 237.85702608728516,172 H236 Z" style="fill:#257de0"><title>5.3.0, multipass on: 1.5 MiB</title></path>
+<text x="247.7" y="166.0" font-size="12" font-weight="600" style="fill:#191919;font-variant-numeric:tabular-nums">1.5 MiB</text>
+</svg>

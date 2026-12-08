@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img" aria-label="Retained JS heap. M tenant instances held in one process, 60-tenant database" font-family='system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'>
+<rect x="0" y="0" width="640" height="330" style="fill:#ffffff"/>
+<text x="56" y="24" font-size="15" font-weight="600" style="fill:#191919">Retained JS heap</text>
+<text x="56" y="43" font-size="12" style="fill:#666666">M tenant instances held in one process, 60-tenant database</text>
+<line x1="56" y1="60" x2="72" y2="60" style="stroke:#8f8f8f;stroke-width:2;stroke-linecap:round"/>
+<circle cx="64" cy="60" r="4" style="fill:#8f8f8f"/>
+<text x="78" y="64" font-size="12" style="fill:#666666">PostGraphile 5.2.2</text>
+<line x1="204.8" y1="60" x2="220.8" y2="60" style="stroke:#257de0;stroke-width:2;stroke-linecap:round"/>
+<circle cx="212.8" cy="60" r="4" style="fill:#257de0"/>
+<text x="226.8" y="64" font-size="12" style="fill:#666666">5.3.0 + multipass</text>
+<line x1="56" y1="282.0" x2="508" y2="282.0" style="stroke:#c2c2c2;stroke-width:1"/>
+<text x="48" y="286.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">0</text>
+<line x1="56" y1="212.7" x2="508" y2="212.7" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="216.7" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">500</text>
+<line x1="56" y1="143.3" x2="508" y2="143.3" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="147.3" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">1,000</text>
+<line x1="56" y1="74.0" x2="508" y2="74.0" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="78.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">1,500</text>
+<text x="14" y="178" font-size="11" text-anchor="middle" transform="rotate(-90 14 178)" style="fill:#666666">MiB</text>
+<text x="65.0" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">1</text>
+<text x="146.4" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">10</text>
+<text x="508.0" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">50</text>
+<text x="282" y="322" font-size="11" text-anchor="middle" style="fill:#666666">Tenant instances (M)</text>
+<polyline points="65.0,278.4 146.4,247.1 508.0,109.5" style="fill:none;stroke:#8f8f8f;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<polyline points="65.0,281.5 146.4,277.8 508.0,262.6" style="fill:none;stroke:#257de0;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle cx="65.0" cy="278.4" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>PostGraphile 5.2.2: 25.7 MiB</title></circle>
+<circle cx="146.4" cy="247.1" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>PostGraphile 5.2.2: 252 MiB</title></circle>
+<circle cx="508.0" cy="109.5" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>PostGraphile 5.2.2: 1,244 MiB</title></circle>
+<circle cx="65.0" cy="281.5" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>5.3.0 + multipass: 3.6 MiB</title></circle>
+<circle cx="146.4" cy="277.8" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>5.3.0 + multipass: 30.5 MiB</title></circle>
+<circle cx="508.0" cy="262.6" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>5.3.0 + multipass: 140 MiB</title></circle>
+<text x="518.0" y="113.5" font-size="12" font-weight="600" style="fill:#191919">1,244 MiB</text>
+<text x="518.0" y="127.5" font-size="11" style="fill:#666666">PostGraphile 5.2.2</text>
+<text x="518.0" y="266.6" font-size="12" font-weight="600" style="fill:#191919">140 MiB</text>
+<text x="518.0" y="280.6" font-size="11" style="fill:#666666">5.3.0 + multipass</text>
+</svg>

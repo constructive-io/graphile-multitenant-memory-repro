@@ -1,0 +1,453 @@
+{
+  "measuredOn": "2026-12-08",
+  "measuredAt": "3e0784b",
+  "environment": {
+    "node": "v24.22.3",
+    "v8": "13.6.233.17-node.63",
+    "arch": "arm64",
+    "cpus": 6,
+    "totalMemoryGiB": 6.8,
+    "postgres": "PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1)",
+    "nodeEnv": "production",
+    "graphileEnv": "production",
+    "quietMs": 5500,
+    "gcPasses": 3
+  },
+  "versions": {
+    "5.2.2": {
+      "postgraphile": "5.2.2",
+      "grafast": "1.2.2",
+      "grafserv": "1.0.4",
+      "graphile-build": "5.2.1",
+      "graphile-build-pg": "5.2.2",
+      "@dataplan/pg": "1.2.2",
+      "pg-introspection": "1.0.2",
+      "graphql": "16.15.0",
+      "pg": "8.23.1",
+      "express": "4.22.3"
+    },
+    "5.3.0+multipass": {
+      "postgraphile": "5.3.0-aardvark.main-20261207134635",
+      "grafast": "1.3.0-aardvark.main-20261207134635",
+      "grafserv": "1.0.4",
+      "graphile-build": "5.2.2-aardvark.main-20261207134635",
+      "graphile-build-pg": "5.3.0-aardvark.main-20261207134635",
+      "@dataplan/pg": "1.3.0-aardvark.main-20261207134635",
+      "pg-introspection": "2.0.0-aardvark.main-20261207134635",
+      "graphql": "16.15.0",
+      "pg": "8.23.1",
+      "express": "4.22.3"
+    }
+  },
+  "repro": {
+    "units": {
+      "retainedHeapMiB": "MiB",
+      "peakRssMiB": "MiB",
+      "buildMs": "ms"
+    },
+    "points": {
+      "a1": {
+        "5.2.2": {
+          "retainedHeapMiB": 4.4362335205078125,
+          "totalHeapMiB": 34.8441162109375,
+          "rssMiB": 139.8359375,
+          "peakRssMiB": 139.8359375,
+          "buildMs": 127.42650000000049,
+          "retainedHeapRangeMiB": [
+            4.435188293457031,
+            4.4444427490234375
+          ],
+          "buildMsRange": [
+            109.52504099999987,
+            237.1728749999993
+          ],
+          "peakRssRangeMiB": [
+            139.66015625,
+            164.62109375
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 3.107421875,
+          "totalHeapMiB": 34.398040771484375,
+          "rssMiB": 139.49609375,
+          "peakRssMiB": 140.0546875,
+          "buildMs": 103.47079200000007,
+          "retainedHeapRangeMiB": [
+            3.104217529296875,
+            3.10797119140625
+          ],
+          "buildMsRange": [
+            97.36624999999913,
+            105.97891700000037
+          ],
+          "peakRssRangeMiB": [
+            139.3203125,
+            140.08203125
+          ]
+        },
+        "sdlHash": [
+          "ffff35c2f2a95d745791e6568647af8bafe9db62c39185e75070a9901edace29"
+        ]
+      },
+      "a20": {
+        "5.2.2": {
+          "retainedHeapMiB": 10.857307434082031,
+          "totalHeapMiB": 41.300514221191406,
+          "rssMiB": 198.66796875,
+          "peakRssMiB": 198.66796875,
+          "buildMs": 227.61995899999965,
+          "retainedHeapRangeMiB": [
+            10.853111267089844,
+            10.873100280761719
+          ],
+          "buildMsRange": [
+            172.54991699999937,
+            230.98595899999964
+          ],
+          "peakRssRangeMiB": [
+            193.46875,
+            203.484375
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 3.1071548461914062,
+          "totalHeapMiB": 34.402793884277344,
+          "rssMiB": 139.7109375,
+          "peakRssMiB": 140.0,
+          "buildMs": 91.45562500000051,
+          "retainedHeapRangeMiB": [
+            3.1048660278320312,
+            3.1091232299804688
+          ],
+          "buildMsRange": [
+            91.17554100000052,
+            113.48199999999997
+          ],
+          "peakRssRangeMiB": [
+            139.8046875,
+            140.09765625
+          ]
+        },
+        "sdlHash": [
+          "ffff35c2f2a95d745791e6568647af8bafe9db62c39185e75070a9901edace29"
+        ]
+      },
+      "a60": {
+        "5.2.2": {
+          "retainedHeapMiB": 25.519638061523438,
+          "totalHeapMiB": 55.991119384765625,
+          "rssMiB": 279.375,
+          "peakRssMiB": 279.6328125,
+          "buildMs": 338.95991700000013,
+          "retainedHeapRangeMiB": [
+            25.49560546875,
+            25.528961181640625
+          ],
+          "buildMsRange": [
+            309.6371659999995,
+            355.2107079999996
+          ],
+          "peakRssRangeMiB": [
+            221.08984375,
+            292.73046875
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 3.1054611206054688,
+          "totalHeapMiB": 34.404014587402344,
+          "rssMiB": 140.17578125,
+          "peakRssMiB": 140.3125,
+          "buildMs": 114.01304199999959,
+          "retainedHeapRangeMiB": [
+            3.1038360595703125,
+            3.1063385009765625
+          ],
+          "buildMsRange": [
+            102.96508399999948,
+            114.30466700000034
+          ],
+          "peakRssRangeMiB": [
+            139.73828125,
+            141.7890625
+          ]
+        },
+        "sdlHash": [
+          "ffff35c2f2a95d745791e6568647af8bafe9db62c39185e75070a9901edace29"
+        ]
+      },
+      "a150": {
+        "5.2.2": {
+          "retainedHeapMiB": 58.31774139404297,
+          "totalHeapMiB": 88.79944610595703,
+          "rssMiB": 349.39453125,
+          "peakRssMiB": 349.91796875,
+          "buildMs": 1047.5775009999988,
+          "retainedHeapRangeMiB": [
+            58.306854248046875,
+            58.323890686035156
+          ],
+          "buildMsRange": [
+            722.9327920000005,
+            2156.7335430000003
+          ],
+          "peakRssRangeMiB": [
+            345.52734375,
+            353.4375
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 3.105438232421875,
+          "totalHeapMiB": 34.40814971923828,
+          "rssMiB": 139.859375,
+          "peakRssMiB": 139.859375,
+          "buildMs": 140.51808299999993,
+          "retainedHeapRangeMiB": [
+            3.10455322265625,
+            3.1066055297851562
+          ],
+          "buildMsRange": [
+            109.16333299999951,
+            154.58358299999963
+          ],
+          "peakRssRangeMiB": [
+            139.6640625,
+            140.01171875
+          ]
+        },
+        "sdlHash": [
+          "ffff35c2f2a95d745791e6568647af8bafe9db62c39185e75070a9901edace29"
+        ]
+      },
+      "b1": {
+        "5.2.2": {
+          "retainedHeapMiB": 25.736007690429688,
+          "totalHeapMiB": 56.20350646972656,
+          "rssMiB": 217.91015625,
+          "peakRssMiB": 217.91015625,
+          "buildMs": 371.03150000000005,
+          "retainedHeapRangeMiB": [
+            25.731689453125,
+            25.737655639648438
+          ],
+          "buildMsRange": [
+            248.6411250000001,
+            489.9037499999995
+          ],
+          "peakRssRangeMiB": [
+            217.03125,
+            292.52734375
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 3.6441879272460938,
+          "totalHeapMiB": 34.94196319580078,
+          "rssMiB": 140.4140625,
+          "peakRssMiB": 140.62109375,
+          "buildMs": 113.72220899999957,
+          "retainedHeapRangeMiB": [
+            3.6419296264648438,
+            3.6473770141601562
+          ],
+          "buildMsRange": [
+            94.2049160000006,
+            119.8680830000003
+          ],
+          "peakRssRangeMiB": [
+            139.96484375,
+            140.7421875
+          ]
+        },
+        "sdlHash": []
+      },
+      "b10": {
+        "5.2.2": {
+          "retainedHeapMiB": 251.97518920898438,
+          "totalHeapMiB": 282.44666290283203,
+          "rssMiB": 597.84375,
+          "peakRssMiB": 598.0390625,
+          "buildMs": 5348.894711000001,
+          "retainedHeapRangeMiB": [
+            249.37867736816406,
+            252.0083465576172
+          ],
+          "buildMsRange": [
+            4304.657335999999,
+            21606.624803000002
+          ],
+          "peakRssRangeMiB": [
+            595.37890625,
+            621.890625
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 30.486297607421875,
+          "totalHeapMiB": 61.78362274169922,
+          "rssMiB": 249.6015625,
+          "peakRssMiB": 250.40625,
+          "buildMs": 700.4332509999995,
+          "retainedHeapRangeMiB": [
+            30.47406005859375,
+            30.48810577392578
+          ],
+          "buildMsRange": [
+            690.0934599999982,
+            753.2409609999986
+          ],
+          "peakRssRangeMiB": [
+            228.359375,
+            251.07421875
+          ]
+        },
+        "sdlHash": []
+      },
+      "b50": {
+        "5.2.2": {
+          "retainedHeapMiB": 1244.3278045654297,
+          "totalHeapMiB": 1274.7922744750977,
+          "rssMiB": 1901.3828125,
+          "peakRssMiB": 1901.3828125,
+          "buildMs": 53106.664684999996,
+          "retainedHeapRangeMiB": [
+            1244.3103866577148,
+            1244.3295059204102
+          ],
+          "buildMsRange": [
+            31669.226681999986,
+            59164.54348699999
+          ],
+          "peakRssRangeMiB": [
+            1892.0,
+            1926.80078125
+          ]
+        },
+        "5.3.0+multipass": {
+          "retainedHeapMiB": 139.55418395996094,
+          "totalHeapMiB": 170.85464477539062,
+          "rssMiB": 408.41796875,
+          "peakRssMiB": 408.70703125,
+          "buildMs": 3212.7593760000027,
+          "retainedHeapRangeMiB": [
+            139.55416870117188,
+            139.56392669677734
+          ],
+          "buildMsRange": [
+            2763.7499159999934,
+            3477.2829229999998
+          ],
+          "peakRssRangeMiB": [
+            405.90625,
+            410.98046875
+          ]
+        },
+        "sdlHash": []
+      }
+    }
+  },
+  "constructiveServer": {
+    "basestock": {
+      "label": "5.1.4, whole-database introspection",
+      "retainedHeapMiB": 121.72753524780273,
+      "buildMs": 988.8493124999986,
+      "rebuildHeapMiB": [
+        116.4,
+        121.71,
+        121.73,
+        122.12,
+        118.31,
+        121.79,
+        121.73,
+        122.1,
+        117.51,
+        120.62,
+        121.73,
+        122.1
+      ],
+      "rebuildBuildMs": [
+        923,
+        900,
+        921,
+        939,
+        1353,
+        1036,
+        1055,
+        1144,
+        988,
+        990,
+        973,
+        1109
+      ],
+      "postgraphile": "5.1.4",
+      "runs": 3
+    },
+    "base": {
+      "label": "5.1.4 + Constructive scoped introspection",
+      "retainedHeapMiB": 2.699310302734375,
+      "buildMs": 657.070417500001,
+      "rebuildHeapMiB": [
+        2.91,
+        2.61,
+        2.43,
+        2.79,
+        2.91,
+        2.61,
+        2.44,
+        2.79,
+        2.91,
+        2.61,
+        2.44,
+        2.79
+      ],
+      "rebuildBuildMs": [
+        602,
+        586,
+        598,
+        614,
+        653,
+        709,
+        721,
+        691,
+        665,
+        644,
+        727,
+        661
+      ],
+      "postgraphile": "5.1.4",
+      "runs": 3
+    },
+    "multipass": {
+      "label": "5.3.0 + multipass",
+      "retainedHeapMiB": 1.467864990234375,
+      "buildMs": 99.17622950000077,
+      "rebuildHeapMiB": [
+        1.68,
+        1.41,
+        1.24,
+        1.52,
+        1.68,
+        1.42,
+        1.24,
+        1.52,
+        1.68,
+        1.42,
+        1.24,
+        1.52
+      ],
+      "rebuildBuildMs": [
+        113,
+        125,
+        131,
+        95,
+        96,
+        97,
+        95,
+        101,
+        95,
+        93,
+        108,
+        102
+      ],
+      "postgraphile": "5.3.0-aardvark.main-20261207134635",
+      "runs": 3
+    }
+  }
+}
