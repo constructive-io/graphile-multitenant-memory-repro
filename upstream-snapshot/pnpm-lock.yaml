@@ -4,6 +4,15 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@dataplan/pg': 1.3.0-aardvark.main-20261207134635
+  grafast: 1.3.0-aardvark.main-20261207134635
+  graphile-build: 5.2.2-aardvark.main-20261207134635
+  graphile-build-pg: 5.3.0-aardvark.main-20261207134635
+  graphile-utils: 5.2.0-aardvark.main-20261207134635
+  pg-introspection: 2.0.0-aardvark.main-20261207134635
+  postgraphile: 5.3.0-aardvark.main-20261207134635
+
 importers:
 
   .:
@@ -39,14 +48,14 @@ packages:
     resolution: {integrity: sha512-bk2joNsWI3AVI949RpER3VBr59p1c1d/AHeg4XxPSMQE5NYfkb7Vv8L3l4TaIivewE2heduj6Fi3U53tAvny7Q==}
     engines: {node: '>=22'}
     peerDependencies:
-      grafast: ^1.0.0-rc.8
+      grafast: 1.3.0-aardvark.main-20261207134635
 
   '@dataplan/pg@1.3.0-aardvark.main-20261207134635':
     resolution: {integrity: sha512-j0v9YIDORFHRwBIi1Fm1b5clf77AG7khf5mjwJ/nkd7m4twbxAZBeOQf156GQm4/L8Sg7OO0pQs8n5r3DK5y3Q==}
     engines: {node: '>=22'}
     peerDependencies:
       '@dataplan/json': ^1.0.2
-      grafast: ^1.3.0-aardvark.main-20261207134635
+      grafast: 1.3.0-aardvark.main-20261207134635
       graphile-config: ^1.0.0-rc.5
       graphql: ^16.9.0
       pg: ^8.7.1
@@ -81,10 +90,6 @@ packages:
 
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
-
-  '@graphile/lru@5.0.1':
-    resolution: {integrity: sha512-qbAcza2wHgeFJgn0970mHCkgeMeYb8oqkciNZDunaULc5640cvGxqKEPhYTRpOE5zUgT9pZm+mAiyiu1hfyuHw==}
-    engines: {node: '>=22'}
 
   '@graphile/lru@5.0.2':
     resolution: {integrity: sha512-I/poggJeE6tUsIiATvJtBVzx7oRzfnK6hwVxSuR3Z9vNXW7WNxwbFuRshfiLEl+VYh034H9ZweCH+p7woc7lNw==}
@@ -619,7 +624,7 @@ packages:
     peerDependencies:
       '@envelop/core': ^5.0.0
       '@whatwg-node/server': ^0.9.64
-      grafast: ^1.0.0-rc.8
+      grafast: 1.3.0-aardvark.main-20261207134635
       graphile-config: ^1.1.3
       graphql: ^16.9.0
       h3: ^1.13.0
@@ -673,21 +678,6 @@ packages:
       grafast: 1.3.0-aardvark.main-20261207134635
       graphile-build: 5.2.2-aardvark.main-20261207134635
       graphile-build-pg: 5.3.0-aardvark.main-20261207134635
-      graphile-config: ^1.0.0-rc.5
-      graphql: ^16.9.0
-      tamedevil: ^0.1.0-rc.5
-    peerDependenciesMeta:
-      graphile-build-pg:
-        optional: true
-
-  graphile-utils@5.2.0-aardvark.next-20261126000638:
-    resolution: {integrity: sha512-N2J9zchlowfL2AjP3VvJMS5M70X9eGoMU8GPrHQQIApbIab3NiVOoR3TCIJc00OtRsfVraC4733n5oYjlgL77g==}
-    engines: {node: '>=22'}
-    peerDependencies:
-      '@dataplan/pg': 1.3.0-aardvark.next-20261126000638
-      grafast: 1.3.0-aardvark.next-20261126000638
-      graphile-build: 5.2.1-aardvark.next-20261126000638
-      graphile-build-pg: 5.3.0-aardvark.next-20261126000638
       graphile-config: ^1.0.0-rc.5
       graphql: ^16.9.0
       tamedevil: ^0.1.0-rc.5
@@ -856,10 +846,6 @@ packages:
     resolution: {integrity: sha512-S0v9PlXqbyL2rUm4mS08rBikWKPX8pndYMN/eWk4lPxIvw/L4cufdlwIiKPi6z29ODfBFGtLlr22fOpJo2aY7w==}
     engines: {node: '>=22'}
 
-  pg-introspection@2.0.0-aardvark.next-20261126000638:
-    resolution: {integrity: sha512-R/eDilEXuGpzDE/JPIio9xujtqaWsl+nabyQMD+q7WJHP6OGKVWjoiIj8ZD1/iZJvCzqzuI09ryg0m8v4/bdFA==}
-    engines: {node: '>=22'}
-
   pg-pool@3.14.0:
     resolution: {integrity: sha512-gKtPkFdQPU3DksooVLi9LsjZxrsBUZIpa+7aVx+LV5pNh0KzP4Zleud2po+ConrxbuXGBJ6Hfer6hdgpIBpBaw==}
     peerDependencies:
@@ -902,12 +888,12 @@ packages:
     hasBin: true
     peerDependencies:
       '@dataplan/json': ^1.0.2
-      '@dataplan/pg': ^1.3.0-aardvark.main-20261207134635
+      '@dataplan/pg': 1.3.0-aardvark.main-20261207134635
       '@envelop/core': ^5.0.0
-      grafast: ^1.3.0-aardvark.main-20261207134635
+      grafast: 1.3.0-aardvark.main-20261207134635
       grafserv: ^1.0.4
-      graphile-build: ^5.2.2-aardvark.main-20261207134635
-      graphile-build-pg: ^5.3.0-aardvark.main-20261207134635
+      graphile-build: 5.2.2-aardvark.main-20261207134635
+      graphile-build-pg: 5.3.0-aardvark.main-20261207134635
       graphile-config: ^1.1.3
       graphql: ^16.9.0
       pg: ^8.7.1
@@ -1232,10 +1218,6 @@ snapshots:
       tabbable: 6.5.2
 
   '@floating-ui/utils@0.2.12': {}
-
-  '@graphile/lru@5.0.1':
-    dependencies:
-      tslib: 2.9.1
 
   '@graphile/lru@5.0.2':
     dependencies:
@@ -1710,7 +1692,7 @@ snapshots:
 
   grafserv@1.0.4(@types/node@26.6.6)(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(use-sync-external-store@1.7.0(react@19.3.1))(ws@8.23.0):
     dependencies:
-      '@graphile/lru': 5.0.1
+      '@graphile/lru': 5.0.2
       debug: 4.4.3(supports-color@7.2.0)
       eventemitter3: 5.0.4
       grafast: 1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0)
@@ -1743,7 +1725,7 @@ snapshots:
       graphile-config: 1.1.3(supports-color@7.2.0)
       graphql: 16.15.0
       jsonwebtoken: 9.0.3
-      pg-introspection: 2.0.0-aardvark.next-20261126000638
+      pg-introspection: 2.0.0-aardvark.main-20261207134635
       pg-sql2: 5.0.2
       tamedevil: 0.1.2
       tslib: 2.9.1
@@ -1783,22 +1765,6 @@ snapshots:
       - supports-color
 
   graphile-utils@5.2.0-aardvark.main-20261207134635(f932b61951f26c37c90d4bc41037dec3):
-    dependencies:
-      '@dataplan/pg': 1.3.0-aardvark.main-20261207134635(@dataplan/json@1.0.2(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0)))(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(pg-sql2@5.0.2)(pg@8.23.1)(supports-color@7.2.0)
-      debug: 4.4.3(supports-color@7.2.0)
-      grafast: 1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0)
-      graphile-build: 5.2.2-aardvark.main-20261207134635(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)
-      graphile-config: 1.1.3(supports-color@7.2.0)
-      graphql: 16.15.0
-      json5: 2.2.3
-      tamedevil: 0.1.2
-      tslib: 2.9.1
-    optionalDependencies:
-      graphile-build-pg: 5.3.0-aardvark.main-20261207134635(@dataplan/pg@1.3.0-aardvark.main-20261207134635(@dataplan/json@1.0.2(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0)))(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(pg-sql2@5.0.2)(pg@8.23.1)(supports-color@7.2.0))(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-build@5.2.2-aardvark.main-20261207134635(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(pg-sql2@5.0.2)(pg@8.23.1)(supports-color@7.2.0)(tamedevil@0.1.2)
-    transitivePeerDependencies:
-      - supports-color
-
-  graphile-utils@5.2.0-aardvark.next-20261126000638(f932b61951f26c37c90d4bc41037dec3):
     dependencies:
       '@dataplan/pg': 1.3.0-aardvark.main-20261207134635(@dataplan/json@1.0.2(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0)))(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(pg-sql2@5.0.2)(pg@8.23.1)(supports-color@7.2.0)
       debug: 4.4.3(supports-color@7.2.0)
@@ -1964,10 +1930,6 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  pg-introspection@2.0.0-aardvark.next-20261126000638:
-    dependencies:
-      tslib: 2.9.1
-
   pg-pool@3.14.0(pg@8.23.1):
     dependencies:
       pg: 8.23.1
@@ -1976,7 +1938,7 @@ snapshots:
 
   pg-sql2@5.0.2:
     dependencies:
-      '@graphile/lru': 5.0.1
+      '@graphile/lru': 5.0.2
       tslib: 2.9.1
 
   pg-types@2.2.0:
@@ -2018,7 +1980,7 @@ snapshots:
       graphile-build: 5.2.2-aardvark.main-20261207134635(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)
       graphile-build-pg: 5.3.0-aardvark.main-20261207134635(@dataplan/pg@1.3.0-aardvark.main-20261207134635(@dataplan/json@1.0.2(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0)))(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(pg-sql2@5.0.2)(pg@8.23.1)(supports-color@7.2.0))(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-build@5.2.2-aardvark.main-20261207134635(grafast@1.3.0-aardvark.main-20261207134635(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0))(graphile-config@1.1.3(supports-color@7.2.0))(graphql@16.15.0)(pg-sql2@5.0.2)(pg@8.23.1)(supports-color@7.2.0)(tamedevil@0.1.2)
       graphile-config: 1.1.3(supports-color@7.2.0)
-      graphile-utils: 5.2.0-aardvark.next-20261126000638(f932b61951f26c37c90d4bc41037dec3)
+      graphile-utils: 5.2.0-aardvark.main-20261207134635(f932b61951f26c37c90d4bc41037dec3)
       graphql: 16.15.0
       iterall: 1.3.0
       jsonwebtoken: 9.0.3
@@ -2182,7 +2144,7 @@ snapshots:
 
   tamedevil@0.1.2:
     dependencies:
-      '@graphile/lru': 5.0.1
+      '@graphile/lru': 5.0.2
       tslib: 2.9.1
 
   transliteration@2.7.0: {}
