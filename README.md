@@ -84,12 +84,12 @@ default dependency graph, its lockfile and the recorded results are unchanged.
 
 | | Pinned version |
 | --- | --- |
-| `postgraphile` | `5.3.0-aardvark.next-20261126000638` (npm `snapshot-next` on 2026-11-26; gitHead `517e762`) |
-| `graphile-build-pg` | `5.3.0-aardvark.next-20261126000638` |
-| `pg-introspection` | `2.0.0-aardvark.next-20261126000638` |
-| `grafast`, `@dataplan/pg` | `1.3.0-aardvark.next-20261126000638` |
-| `graphile-build` | `5.2.1-aardvark.next-20261126000638` |
-| `graphile-utils` | `5.2.0-aardvark.next-20261126000638` |
+| `postgraphile` | `5.3.0-aardvark.main-20261207134635` (npm `snapshot-main` on 2026-12-07; gitHead `ddac981`) |
+| `graphile-build-pg` | `5.3.0-aardvark.main-20261207134635` |
+| `pg-introspection` | `2.0.0-aardvark.main-20261207134635` |
+| `grafast`, `@dataplan/pg` | `1.3.0-aardvark.main-20261207134635` |
+| `graphile-build` | `5.2.2-aardvark.main-20261207134635` |
+| `graphile-utils` | `5.2.0-aardvark.main-20261207134635` |
 
 From a clean checkout:
 
