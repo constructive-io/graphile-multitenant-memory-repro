@@ -77,7 +77,8 @@ schema-scoped idea, which multipass replaces upstream.
 
 The [HTTP load report](constructive-http.md) measures the whole server with 480 tenant APIs on one database. With
 400 resident handlers its RSS was 618 MiB with multipass against 1,027 MiB on Constructive main,
-and a new tenant's handler built in 28–43 ms against 464–617 ms.
+and a new tenant's handler built in 28–43 ms against 464–617 ms. Its [second run](constructive-http.md#three-stages-stock-scoped-and-multipass-introspection) adds stock
+introspection: about 71 MiB of RSS per handler on the same database.
 
 ## Method
 

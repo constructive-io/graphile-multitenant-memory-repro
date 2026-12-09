@@ -5,6 +5,8 @@ Measured on 2026-12-08 with the multi-tenant HTTP benchmark from
 its own schema-scoped introspection on PostGraphile 5.1.4, with
 [constructive#2113](https://github.com/constructive-io/constructive/pull/2113), which moves the server to PostGraphile
 `5.3.0-aardvark.main-20261207134635` with multipass introspection. See the [5.3.0 report](README.md) for the memory repro.
+A [second run](#three-stages-stock-scoped-and-multipass-introspection) adds main with PostGraphile's stock
+introspection of the whole database, the server before scoped introspection.
 
 ## Summary
 
@@ -22,10 +24,61 @@ its own schema-scoped introspection on PostGraphile 5.1.4, with
   median (360 ms at p95) with multipass, against 2,765 ms (3,904 ms) on main.
   Hot-tenant p99 during cold batches was 50 ms against 130 ms. The hot-tenant median was lower on main
   (8.5 ms against 12.5 ms) in all three trials; this benchmark does not show why.
+- **Three stages** ([below](#three-stages-stock-scoped-and-multipass-introspection), 5 to 20 resident tenants, cache limit
+  20): with PostGraphile's stock introspection each handler added about 71 MiB of RSS, and 20 resident tenants
+  took 1,743 MiB, against 259 MiB with scoped introspection and 221 MiB with multipass. New
+  tenants' handlers built in 448–875 ms (stock), 432–664 ms (scoped) and 41–59 ms
+  (multipass). With 24 tenants and room for 20, p99 was 5,476, 1,743 and 186 ms in the same order.
 
 ![Server RSS with resident tenant handlers](figures/cnc-http-rss.svg)
 
 ![Cold handler build time](figures/cnc-http-build.svg)
+
+## Three stages: stock, scoped and multipass introspection
+
+This run adds the server as it was before Constructive's scoped introspection. It is main with the scoped preset
+switched off by a lab-only change (`LAB_STOCK_INTROSPECTION=1`, not pushed), so every handler uses PostGraphile
+5.1.4's stock introspection of the whole database. Stock handlers are large, so the run loads 5, 10, 15 and 20
+tenants with a cache limit of 20, then 24 tenants to force evictions. The fixture is a fresh copy of the same 480
+tenants. The driver and the other server settings are those of the run above, except the cache: an entry limit of 20
+and a 16 GiB heap budget, so that the entry limit applies. Three trials per build, alternating builds; medians.
+
+| | Stock (5.1.4) | Scoped (5.1.4) | Multipass (5.3.0) |
+| --- | ---: | ---: | ---: |
+| RSS with 20 resident handlers | 1,743 MiB | 259 MiB | 221 MiB |
+| RSS added per handler | 71 MiB | 1.8 MiB¹ | 0.9 MiB¹ |
+| Cold handler build, median per level | 448–875 ms | 432–664 ms | 41–59 ms |
+| Steady p99 with 20 resident handlers | 34.5 ms | 30.6 ms | 26.7 ms |
+| 24 tenants, cache limit 20: requests sent of 960 | 270 | 933 | 935 |
+| 24 tenants: handler rebuilds, median rebuild | 42, 1,868 ms | 160, 561 ms | 900, 29 ms |
+| 24 tenants: p99 | 5,476 ms | 1,743 ms | 186 ms |
+| Peak RSS of the run | 1,966 MiB | 589 MiB | 526 MiB |
+
+¹ From the run above (25 to 400 handlers). Between 5 and 20 handlers, scoped and multipass RSS moved by up to
+105 MiB with garbage collection, more than these handlers add.
+
+![Server RSS with stock, scoped and multipass introspection](figures/cnc-http-stages-rss.svg)
+
+![Cold handler build time with stock, scoped and multipass introspection](figures/cnc-http-stages-build.svg)
+
+- **Memory.** Stock introspection keeps the whole database catalog in every handler: about 71 MiB of RSS per tenant
+  on this fixture, against 1.8 MiB with scoped introspection and 0.9 MiB with multipass. The cost grows with
+  the whole database, not with the tenant's own API (scenario A in the [5.3.0 report](README.md)).
+- **Builds.** Stock builds took 448–875 ms. Once evictions began, its rebuilds took 1,868 ms, the driver's 8
+  in-flight slots filled, and it sent 270 of 960 requests. Multipass rebuilt 900 handlers for 935 requests
+  at 24 tenants and kept p99 at 186 ms.
+- **Resident handlers serve alike.** With every tenant resident, steady p99 was 34.5, 30.6 and 26.7 ms. The
+  introspection mode changes memory and build time, not the cost of serving a built handler.
+- **Checks.** No trial had failed responses or HTTP 503s. The analyzer matched every client send to a server receipt.
+  A two-second chart render ran on the host during the first stock trial's 15-tenant phase; that phase's RSS and
+  p99 are in line with the other two stock trials.
+- **CPU.** In a pilot, stock builds kept whole-host CPU above 85% for two consecutive seconds, which stops a trial,
+  so the runner's CPU guard was off for all three builds in this run. CPU peaked at 100% in the stock trials,
+  66% scoped and 61% multipass.
+- **Skipped sends.** At 5 to 20 tenants the driver skipped 12–20% of scheduled sends in every build because it
+  woke up late, as at the first level of the run above.
+- **Cache estimate.** The cache sizes a stock handler at about 55 MiB, close to its real cost. It sizes scoped and
+  multipass handlers at 10–13 MiB against their 1–2 MiB.
 
 ## Capacity workload
 
@@ -44,7 +97,9 @@ Tenant hosts are added in steps; after each step the driver sends 20 requests pe
 At 480 tenants the cache limit (400) evicts handlers that steady traffic then rebuilds. In the 48 s phase the driver
 scheduled 960 requests; it sent 791 on main (reaching 419 tenants, 87 rebuilds)
 and 953 with multipass (reaching 480 tenants, 796 rebuilds), medians of three trials.
-A scheduled request is skipped when 8 are already in flight. Every capacity request returned the tenant's own data; none failed or returned 503.
+The driver skips a scheduled request when 8 are already in flight, and also when it wakes up late. Late wake-ups cost
+13–15% of sends at 25 tenants, the first level, and 1–2% at 100 to 400 tenants, in both builds.
+Every capacity request returned the tenant's own data; none failed or returned 503.
 
 Peak RSS came while evicted handlers were being rebuilt, in the 480-tenant phase or the revisit that follows it: a
 median of 1,469 MiB on main

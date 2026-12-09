@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" role="img" aria-label="Constructive server: cold handler build, three stages. Median build of a new tenant handler while loading each capacity level" font-family='system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'>
+<rect x="0" y="0" width="700" height="330" style="fill:#ffffff"/>
+<text x="56" y="24" font-size="15" font-weight="600" style="fill:#191919">Constructive server: cold handler build, three stages</text>
+<text x="56" y="43" font-size="12" style="fill:#666666">Median build of a new tenant handler while loading each capacity level</text>
+<line x1="56" y1="60" x2="72" y2="60" style="stroke:#8f8f8f;stroke-width:2;stroke-linecap:round;stroke-dasharray:6 4"/>
+<circle cx="64" cy="60" r="4" style="fill:#ffffff;stroke:#8f8f8f;stroke-width:2"/>
+<text x="78" y="64" font-size="12" style="fill:#666666">main, stock (5.1.4)</text>
+<line x1="211.39999999999998" y1="60" x2="227.39999999999998" y2="60" style="stroke:#8f8f8f;stroke-width:2;stroke-linecap:round"/>
+<circle cx="219.39999999999998" cy="60" r="4" style="fill:#8f8f8f"/>
+<text x="233.39999999999998" y="64" font-size="12" style="fill:#666666">main, scoped (5.1.4)</text>
+<line x1="373.4" y1="60" x2="389.4" y2="60" style="stroke:#257de0;stroke-width:2;stroke-linecap:round"/>
+<circle cx="381.4" cy="60" r="4" style="fill:#257de0"/>
+<text x="395.4" y="64" font-size="12" style="fill:#666666">#2113, multipass (5.3.0)</text>
+<line x1="56" y1="282.0" x2="528" y2="282.0" style="stroke:#c2c2c2;stroke-width:1"/>
+<text x="48" y="286.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">0</text>
+<line x1="56" y1="230.0" x2="528" y2="230.0" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="234.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">250</text>
+<line x1="56" y1="178.0" x2="528" y2="178.0" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="182.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">500</text>
+<line x1="56" y1="126.0" x2="528" y2="126.0" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="130.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">750</text>
+<line x1="56" y1="74.0" x2="528" y2="74.0" style="stroke:#e7e7e7;stroke-width:1"/>
+<text x="48" y="78.0" font-size="11" text-anchor="end" style="fill:#666666;font-variant-numeric:tabular-nums">1,000</text>
+<text x="14" y="178" font-size="11" text-anchor="middle" transform="rotate(-90 14 178)" style="fill:#666666">ms</text>
+<text x="174.0" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">5</text>
+<text x="292.0" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">10</text>
+<text x="410.0" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">15</text>
+<text x="528.0" y="300" font-size="11" text-anchor="middle" style="fill:#666666;font-variant-numeric:tabular-nums">20</text>
+<text x="292" y="322" font-size="11" text-anchor="middle" style="fill:#666666">Resident tenant handlers</text>
+<polyline points="174.0,188.9 292.0,162.2 410.0,160.7 528.0,100.0" style="fill:none;stroke:#8f8f8f;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 4"/>
+<polyline points="174.0,143.9 292.0,175.0 410.0,186.5 528.0,192.1" style="fill:none;stroke:#8f8f8f;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<polyline points="174.0,269.8 292.0,271.6 410.0,271.4 528.0,273.4" style="fill:none;stroke:#257de0;stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<circle cx="174.0" cy="188.9" r="4" style="fill:#ffffff;stroke:#8f8f8f;stroke-width:2"><title>main, stock (5.1.4): 448 ms</title></circle>
+<circle cx="292.0" cy="162.2" r="4" style="fill:#ffffff;stroke:#8f8f8f;stroke-width:2"><title>main, stock (5.1.4): 576 ms</title></circle>
+<circle cx="410.0" cy="160.7" r="4" style="fill:#ffffff;stroke:#8f8f8f;stroke-width:2"><title>main, stock (5.1.4): 583 ms</title></circle>
+<circle cx="528.0" cy="100.0" r="4" style="fill:#ffffff;stroke:#8f8f8f;stroke-width:2"><title>main, stock (5.1.4): 875 ms</title></circle>
+<circle cx="174.0" cy="143.9" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>main, scoped (5.1.4): 664 ms</title></circle>
+<circle cx="292.0" cy="175.0" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>main, scoped (5.1.4): 515 ms</title></circle>
+<circle cx="410.0" cy="186.5" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>main, scoped (5.1.4): 459 ms</title></circle>
+<circle cx="528.0" cy="192.1" r="4" style="fill:#8f8f8f;stroke:#ffffff;stroke-width:2"><title>main, scoped (5.1.4): 432 ms</title></circle>
+<circle cx="174.0" cy="269.8" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>#2113, multipass (5.3.0): 59 ms</title></circle>
+<circle cx="292.0" cy="271.6" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>#2113, multipass (5.3.0): 50 ms</title></circle>
+<circle cx="410.0" cy="271.4" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>#2113, multipass (5.3.0): 51 ms</title></circle>
+<circle cx="528.0" cy="273.4" r="4" style="fill:#257de0;stroke:#ffffff;stroke-width:2"><title>#2113, multipass (5.3.0): 41 ms</title></circle>
+<text x="538.0" y="104.0" font-size="12" font-weight="600" style="fill:#191919">875 ms</text>
+<text x="538.0" y="118.0" font-size="11" style="fill:#666666">main, stock (5.1.4)</text>
+<text x="538.0" y="196.1" font-size="12" font-weight="600" style="fill:#191919">432 ms</text>
+<text x="538.0" y="210.1" font-size="11" style="fill:#666666">main, scoped (5.1.4)</text>
+<text x="538.0" y="277.4" font-size="12" font-weight="600" style="fill:#191919">41 ms</text>
+<text x="538.0" y="291.4" font-size="11" style="fill:#666666">#2113, multipass (5.3.0)</text>
+</svg>
